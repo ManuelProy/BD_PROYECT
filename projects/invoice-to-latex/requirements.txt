@@ -2,5 +2,5 @@ opencv-python>=4.9
 pytesseract>=0.3.10
 Pillow>=10.2
 numpy>=1.26
-matplotlib>=3.8
+matplotlib>=3.11.2
 jupyterlab>=4.0
