@@ -4,4 +4,4 @@ opencv-python>=4.9
 roboflow>=1.1
 youtube-dl>=2021.12
 matplotlib>=3.8
-jupyterlab>=4.0
+jupyterlab>=4.6.7
