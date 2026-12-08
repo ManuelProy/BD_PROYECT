@@ -1,6 +1,6 @@
 torch>=2.2
 torchvision>=0.17
-opencv-python>=4.9
+opencv-python>=5.1.0.95
 roboflow>=1.1
 youtube-dl>=2021.12
 matplotlib>=3.8
