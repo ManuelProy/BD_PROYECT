@@ -1,43 +1,34 @@
-# Windows image file caches
-Thumbs.db
-ehthumbs.db
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
 
-# Folder config file
-Desktop.ini
+# Notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
 
-# Recycle Bin used on file shares
-$RECYCLE.BIN/
+# Datos y salidas
+data/
+!**/data/README.md
+outputs/
+runs/
+*.pt
+*.pth
+*.jpg
+*.png
+!docs/**/*.png
 
-# Windows Installer files
-*.cab
-*.msi
-*.msm
-*.msp
+# Secretos
+.env
+.env.*
+secrets.*
 
-# Windows shortcuts
-*.lnk
-
-# =========================
-# Operating System Files
-# =========================
-
-# OSX
-# =========================
-
+# Herramientas y sistema
+.pytest_cache/
+.ruff_cache/
 .DS_Store
-.AppleDouble
-.LSOverride
-
-# Thumbnails
-._*
-
-# Files that might appear on external disk
-.Spotlight-V100
-.Trashes
-
-# Directories potentially created on remote AFP share
-.AppleDB
-.AppleDesktop
-Network Trash Folder
-Temporary Items
-.apdisk
+Thumbs.db
